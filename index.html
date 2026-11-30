@@ -397,12 +397,12 @@ ul.list{list-style:none;margin:0;padding:0}
       <h2>피클 비서실</h2>
       <p class="sub">상인 님의 오늘을 한 화면에 정리해 뒀어요. 방 안의 사물을 눌러도 바로 이동합니다.</p>
       <div class="hero-list">
-        <div><i class="dot urgent"></i><span id="heroTasks">오늘 마감 5건 · 체크 0건</span></div>
-        <div><i class="dot ok"></i><span>라운지 12/12 · 아고라 2/2 완주 · 티스토리 24회차 발행</span></div>
-        <div><i class="dot warn"></i><span>보안 대기 2건 — 다나와 · 개인정보포털</span></div>
+        <div><i class="dot urgent"></i><span id="heroTasks">우선 할 일 9건 · 체크 0건</span></div>
+        <div><i class="dot ok"></i><span>라운지 12/12 · 아고라 2/2 완주 · 티스토리 25회차 발행</span></div>
+        <div><i class="dot warn"></i><span>보안·확인 3건 — 다나와 · 개인정보포털 · 위기브</span></div>
         <div><i class="dot"></i><span>다음 알림 12-04 08:50 — 숲나들e 1월 주말 추첨</span></div>
       </div>
-      <div class="stamp">🕘 <b>2026.11.30 (월) 09:30</b> KST 기준</div>
+      <div class="stamp">🕘 <b>2026.12.01 (화) 08:50</b> KST 기준</div>
     </div>
     <div class="hero-art">
       <svg id="room" viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="roomTitle roomDesc">
@@ -471,10 +471,10 @@ ul.list{list-style:none;margin:0;padding:0}
   </section>
 
   <div class="stats">
-    <button class="stat urgent" data-focus="tasks"><b>5</b><span>오늘 마감</span></button>
+    <button class="stat urgent" data-focus="tasks"><b>9</b><span>우선 할 일</span></button>
     <button class="stat ok" data-focus="auto"><b>12/12</b><span>라운지 완주</span></button>
     <button class="stat" data-focus="shop"><b>5</b><span>미작성 후기</span></button>
-    <button class="stat" data-focus="shop"><b>2</b><span>보안 대기</span></button>
+    <button class="stat" data-focus="shop"><b>3</b><span>보안·확인</span></button>
   </div>
   <!-- ------------------------------------------------------------ toolbar -->
   <div class="toolbar" id="toolbar">
@@ -504,63 +504,77 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M16 3v3M4 8.5h16M5.5 5h13a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 18.5 21h-13A1.5 1.5 0 0 1 4 19.5v-13A1.5 1.5 0 0 1 5.5 5Z"/><path d="m9 14.5 2 2 4-4.5"/></svg></span>
         <div>
           <h2 id="t-tasks">오늘 마감 &amp; 우선 할 일</h2>
-          <div class="meta">마감 5건 · 예정 2건</div>
+          <div class="meta">우선 9건 · 마감 임박 1건</div>
         </div>
-        <div class="right"><span class="badge urgent">오늘 5</span></div>
+        <div class="right"><span class="badge urgent">D-1 1</span></div>
       </div>
 
-      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">7</span></b></span><span id="progressNote">남은 7건</span></div>
-      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
+      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">9</span></b></span><span id="progressNote">남은 9건</span></div>
+      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
 
       <ul class="list" id="todoList">
-        <li class="item todo" id="item-t1" data-q="네이버 라운지 서포터즈 1기 활동비 개인정보 주민등록번호 입력 정산">
+        <li class="item todo" id="item-t1" data-q="네이버 라운지 서포터즈 1기 활동비 주민등록번호 입력 정산 12-02">
           <label class="check"><input type="checkbox" data-id="t1"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버 라운지 1기 서포터즈 활동비</h3><span class="chip urgent">오늘 마감</span></div>
-            <p>개인정보 입력 → 주민등록번호 입력은 <b>12-02</b>까지</p>
+            <div class="row"><h3>네이버 라운지 1기 서포터즈 활동비</h3><span class="chip urgent">D-1 · 12-02</span></div>
+            <p>주민등록번호 입력 <b>내일(12-02)</b>까지 — 미입력 시 지급 취소</p>
           </div>
         </li>
-        <li class="item todo" id="item-t2" data-q="연제구청 유튜브 구독 이벤트 캡처 제출">
+        <li class="item todo" id="item-t2" data-q="제이뷰주식회사 확인요청 레시피렌즈 v1.0 인계 검수 회신 github AlexRyu recipelens">
           <label class="check"><input type="checkbox" data-id="t2"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>연제구청 유튜브 구독 이벤트</h3><span class="chip urgent">오늘 마감</span></div>
-            <p>구독 화면 캡처 제출</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t3" data-q="동네검증단 송도 피부과 체험단 신청 여부 결정">
-          <label class="check"><input type="checkbox" data-id="t3"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>동네검증단 송도 피부과 체험단</h3><span class="chip urgent">오늘 마감</span></div>
-            <p>신청 여부 결정</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t4" data-q="제이뷰주식회사 확인요청 메일 레시피렌즈 v1.0 검수 github AlexRyu recipelens 초대 lsi307-create 회신">
-          <label class="check"><input type="checkbox" data-id="t4"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>제이뷰주식회사 ‘확인요청’ 메일</h3><span class="chip urgent">오늘</span></div>
-            <p>레시피렌즈 v1.0 (<b>1,100만 원</b>) 검수 확인 + <b>GitHub ID lsi307-create</b> 회신<br>
+            <div class="row"><h3>제이뷰주식회사 ‘확인요청’ 회신</h3><span class="chip soon">회신 대기</span></div>
+            <p>레시피렌즈 v1.0 인계 <b>1,100만 원</b>(공급가 1,000만 + 부가세 100만) 검수 확인 · GitHub ID <b>lsi307-create</b> 회신<br>
               <a href="https://github.com/AlexRyu/recipelens" target="_blank" rel="noopener">github.com/AlexRyu/recipelens</a></p>
           </div>
         </li>
-        <li class="item todo" id="item-t5" data-q="네이버 블로그 임시저장 발행 타이베이 eSIM 야간매점 후기 디너의여왕 리뷰 등록">
+        <li class="item todo" id="item-t3" data-q="무니스마케팅 리프트 넥가드 블로그 체험단 회신 여부 결정">
+          <label class="check"><input type="checkbox" data-id="t3"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>무니스마케팅 ‘리프트 넥가드’ 체험단</h3><span class="chip soon">결정</span></div>
+            <p>제품 무상 · <b>원고료 없음</b> — 수령 후 3일 초안 · 5일 내 발행, 회신에 성함·연락처·블로그·배송지</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t4" data-q="네이버 블로그 임시저장 발행 타이베이 eSIM 야간매점 후기 슬픈 열대">
+          <label class="check"><input type="checkbox" data-id="t4"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>네이버 블로그 임시저장 3편 발행</h3><span class="chip">발행 대기</span></div>
+            <p>대만 타이베이 eSIM · 안양 야간매점(사진 15곳 + 스폰서 배너) · &lt;슬픈 열대&gt; — 폰에서 사진 얹어 발행</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t5" data-q="네이버페이 고객확인제도 재이행 본인확인">
           <label class="check"><input type="checkbox" data-id="t5"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버 블로그 임시저장본 발행</h3><span class="chip urgent">오늘</span></div>
-            <p>타이베이 eSIM 수정본 (<b>07:30 저장</b>) · 안양 야간매점 후기(사진 15곳, 디너의여왕 리뷰 등록 필요)</p>
+            <div class="row"><h3>네이버페이 고객확인제도 재이행</h3><span class="chip soon">~12-09</span></div>
+            <p>미이행 시 결제·송금·충전 제한</p>
           </div>
         </li>
-        <li class="item todo" id="item-t6" data-q="네이버페이 고객확인제도 재이행 본인확인">
+        <li class="item todo" id="item-t6" data-q="숲나들e 1월 주말 추첨 오픈 알림 12-04">
           <label class="check"><input type="checkbox" data-id="t6"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버페이 고객확인제도 재이행</h3><span class="chip soon">~12-09</span></div>
-            <p>본인 확인 마무리</p>
+            <div class="row"><h3>숲나들e 1월 주말 추첨</h3><span class="chip">12-04</span></div>
+            <p><b>12-04 09:00</b> 접수 오픈(12-09 18:00까지 · 발표 12-10 16:00) — 08:50 알림 예정</p>
           </div>
         </li>
-        <li class="item todo" id="item-t7" data-q="숲나들e 1월 주말 추첨 오픈 알림 12-04">
+        <li class="item todo" id="item-t7" data-q="알리익스프레스 미작성 후기 네이처하이크 의자 12-13 만료">
           <label class="check"><input type="checkbox" data-id="t7"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>숲나들e 1월 주말 추첨</h3><span class="chip">12-04</span></div>
-            <p>오픈 알림 <b>12-04 08:50</b> 예정</p>
+            <div class="row"><h3>알리 미작성 후기 5건</h3><span class="chip">12-13</span></div>
+            <p>네이처하이크 의자 리뷰가 <b>12-13 만료</b>로 가장 급함 · 사진 후기 우선</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t8" data-q="동대구 광명 서울 KTX 12월 13일 전화 예매 네이버 예매">
+          <label class="check"><input type="checkbox" data-id="t8"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>12-13 동대구 → 광명·서울 KTX</h3><span class="chip">12-13</span></div>
+            <p>16시 이후 성인 2매 — 철도고객센터(<b>1588-7788</b>, 08~20시) 전화 예매나 네이버 예매 중 선택 대기</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t9" data-q="자동차데이터플랫폼 기관 메일 전환 12-31 bigdata-car">
+          <label class="check"><input type="checkbox" data-id="t9"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>자동차데이터플랫폼 기관 메일 전환</h3><span class="chip">12-31</span></div>
+            <p>2027-01-01부터 개인 메일 계정 이용 제한 — 기관 메일로 전환·등록</p>
           </div>
         </li>
       </ul>
@@ -585,11 +599,11 @@ ul.list{list-style:none;margin:0;padding:0}
         </div>
         <div class="match">
           <span class="when"><b>12-03 (목)</b>04:30</span>
-          <span class="who">vs 선덜랜드 <small>새벽</small></span>
+          <span class="who">vs 선덜랜드 <small>안필드 · 새벽</small></span>
         </div>
         <div class="match">
           <span class="when"><b>12-05 (토)</b>21:30</span>
-          <span class="who">vs 첼시</span>
+          <span class="who">vs 첼시 <small>스탬퍼드 브리지</small></span>
         </div>
       </div>
 
@@ -599,8 +613,8 @@ ul.list{list-style:none;margin:0;padding:0}
           <h3>자율주행</h3>
           <!-- <span class="tagline">업무 연계</span> -->
         </div>
-        <div class="event"><span class="dt">11-30</span><span><b>광주 자율주행 실증 1호 차량</b> 운행 시작</span></div>
-        <div class="event"><span class="dt">12-23</span><span><b>자율주행자동차법</b> 시행</span></div>
+        <div class="event"><span class="dt">12-23</span><span><b>자율주행자동차법</b> 시행 — 무인차 사고 책임 기준</span></div>
+        <div class="event"><span class="dt">01-01</span><span><b>자동차데이터플랫폼</b> 개인 메일 계정 이용 제한</span></div>
       </div>
 
       <div class="int-block" id="item-kbo">
@@ -610,8 +624,10 @@ ul.list{list-style:none;margin:0;padding:0}
           <span class="tagline">스토브리그</span>
         </div>
         <p style="font-size:12.4px;color:var(--text-2);margin-top:7px;line-height:1.55;font-weight:500">
-          삼성 라이온즈 쪽 흐름 계속 추적 중 — 새 소식은 아침 브리핑에 정리합니다.
+          구자욱 FA 3파전(두산·SSG·삼성) 계속 추적 중 — 새 소식은 아침 브리핑에 정리합니다.
         </p>
+        <div class="event"><span class="dt">12-02</span><span><b>노시환 MLB 포스팅</b> 마감 07:00</span></div>
+        <div class="event"><span class="dt">FA</span><span><b>구자욱 FA</b> 두산 ‘구체적 금액’ vs SSG 올인</span></div>
       </div>
     </section>
 
@@ -624,7 +640,7 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8.5 21h7M12 17.2V21"/><path d="M6.4 13.2l2.8-3.4 2.4 2.2 2.6-3.6 3 2.6"/></svg></span>
         <div>
           <h2 id="t-auto">콘텐츠 자동 발행</h2>
-          <div class="meta">오늘 09:30 기준 발행 로그</div>
+          <div class="meta">오늘 08:50 기준 발행 로그</div>
         </div>
         <div class="right"><span class="badge ok">4곳 가동</span></div>
       </div>
@@ -633,7 +649,7 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf naver">N</span>
         <div class="body">
           <div class="t"><h3>네이버 라운지<small>문화부이기자</small></h3><span class="chip auto">12/12</span></div>
-          <p>오늘 <b>12편 완주</b> · 누적 <b>463편</b> · 미발행 라운지 <b>4곳</b> 남음</p>
+          <p>오늘 <b>12편 완주</b> · 누적 DB <b>323건</b>(프로필 477편) · 72개 라운지 <b>100%</b> 1편 이상</p>
           <div class="mini-bar"><i style="width:100%"></i></div>
         </div>
       </div>
@@ -642,7 +658,7 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf daum">D</span>
         <div class="body">
           <div class="t"><h3>다음 아고라<small>K리그이기자</small></h3><span class="chip auto">2/2</span></div>
-          <p>‘오늘의K리그’ 수원 형제 승격·준PO · ‘오늘의 해외축구’ 손흥민 멀티골</p>
+          <p>1회차 <b>한일전</b> U-17 32강 프리뷰 · 2회차 <b>오늘의KBO</b> 구자욱 FA 3파전</p>
           <div class="mini-bar"><i style="width:100%"></i></div>
         </div>
       </div>
@@ -650,17 +666,17 @@ ul.list{list-style:none;margin:0;padding:0}
       <div class="auto-row">
         <span class="pf tistory">T</span>
         <div class="body">
-          <div class="t"><h3>티스토리<small>AI이모씨</small></h3><span class="chip auto">24회차</span></div>
-          <p>오늘 <b>자율주행</b> 편 발행 완료 · 누적 24편<br>
-            <a href="https://lsi307.tistory.com/24" target="_blank" rel="noopener">lsi307.tistory.com/24</a></p>
+          <div class="t"><h3>티스토리<small>AI이모씨</small></h3><span class="chip auto">25회차</span></div>
+          <p>오늘 <b>로봇</b> 편 발행 완료(08:39) · 누적 25편<br>
+            <a href="https://lsi307.tistory.com/25" target="_blank" rel="noopener">lsi307.tistory.com/25</a></p>
         </div>
       </div>
 
       <div class="auto-row">
         <span class="pf naver">B</span>
         <div class="body">
-          <div class="t"><h3>네이버 블로그<small>이모씨</small></h3><span class="chip">임시저장 9</span></div>
-          <p>1일 2포스팅 목표 관리 중 · 임시저장함 <b>9건</b></p>
+          <div class="t"><h3>네이버 블로그<small>이모씨</small></h3><span class="chip">3편 대기</span></div>
+          <p>1일 2포스팅 목표 · 폰 발행 기다리는 3편 — 대만 eSIM · 안양 야간매점 · 슬픈 열대</p>
         </div>
       </div>
 
@@ -681,7 +697,7 @@ ul.list{list-style:none;margin:0;padding:0}
           <h2 id="t-shop">쇼핑 · 배송 · 보안</h2>
           <div class="meta">알리 수령 완료 · 후기 5건 대기</div>
         </div>
-        <div class="right"><span class="badge urgent">보안 2</span></div>
+        <div class="right"><span class="badge urgent">보안 3</span></div>
       </div>
 
       <div class="shop-block">
@@ -713,6 +729,12 @@ ul.list{list-style:none;margin:0;padding:0}
         <p>잔여 <b>5곳</b> 추적 중</p>
         <div class="kv"><span class="pill">진행 중</span></div>
       </div>
+
+      <div class="shop-block">
+        <div class="shop-t"><span class="dot" style="background:#b07a11"></span>위기브 신규 가입</div>
+        <p>11-30 17:27 회원가입 메일 수신 — <b>본인 가입 여부 확인</b> 필요</p>
+        <div class="kv"><span class="pill warn">확인 대기</span></div>
+      </div>
     </section>
 
    </div>
@@ -724,8 +746,8 @@ ul.list{list-style:none;margin:0;padding:0}
   </div>
 
   <p class="foot">
-    피클이 <b>매일 09:30</b>에 메일·발행 로그·배송·일정을 훑어 정리해 두는 비서실입니다.<br>
-    마지막 갱신 <b>2026.11.30 (월) 09:30 KST</b>
+    피클이 <b>매일 08:45</b>에 메일·발행 로그·배송·일정을 훑어 정리해 두는 비서실입니다.<br>
+    마지막 갱신 <b>2026.12.01 (화) 08:50 KST</b>
   </p>
 </div>
 
@@ -777,7 +799,7 @@ ul.list{list-style:none;margin:0;padding:0}
     else note.textContent = '남은 ' + (total - done) + '건';
     boxes.forEach(b => b.closest('.todo').classList.toggle('done', b.checked));
     const heroEl = document.getElementById('heroTasks');
-    if (heroEl) heroEl.textContent = '오늘 마감 5건 · 체크 ' + done + '건';
+    if (heroEl) heroEl.textContent = '우선 할 일 ' + total + '건 · 체크 ' + done + '건';
   }
   boxes.forEach(b => {
     if (state[b.dataset.id]) b.checked = true;
