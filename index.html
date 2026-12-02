@@ -397,12 +397,12 @@ ul.list{list-style:none;margin:0;padding:0}
       <h2>피클 비서실</h2>
       <p class="sub">상인 님의 오늘을 한 화면에 정리해 뒀어요. 방 안의 사물을 눌러도 바로 이동합니다.</p>
       <div class="hero-list">
-        <div><i class="dot urgent"></i><span id="heroTasks">우선 할 일 9건 · 체크 0건</span></div>
+        <div><i class="dot urgent"></i><span id="heroTasks">우선 할 일 12건 · 체크 0건</span></div>
         <div><i class="dot ok"></i><span>라운지 12/12 · 아고라 2/2 완주 · 티스토리 26회차 발행</span></div>
         <div><i class="dot warn"></i><span>보안·확인 4건 — 다나와 · 위기브 · 개인정보포털 · 저장소 공개</span></div>
         <div><i class="dot"></i><span>다음 알림 12-04 08:50 — 숲나들e 1월 주말 추첨</span></div>
       </div>
-      <div class="stamp">🕘 <b>2026.12.02 (수) 08:50</b> KST 기준</div>
+      <div class="stamp">🕘 <b>2026.12.03 (목) 08:50</b> KST 기준</div>
     </div>
     <div class="hero-art">
       <svg id="room" viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="roomTitle roomDesc">
@@ -471,7 +471,7 @@ ul.list{list-style:none;margin:0;padding:0}
   </section>
 
   <div class="stats">
-    <button class="stat urgent" data-focus="tasks"><b>9</b><span>우선 할 일</span></button>
+    <button class="stat urgent" data-focus="tasks"><b>12</b><span>우선 할 일</span></button>
     <button class="stat ok" data-focus="auto"><b>12/12</b><span>라운지 완주</span></button>
     <button class="stat" data-focus="shop"><b>5</b><span>미작성 후기</span></button>
     <button class="stat" data-focus="shop"><b>4</b><span>보안·확인</span></button>
@@ -504,74 +504,96 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M16 3v3M4 8.5h16M5.5 5h13a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 18.5 21h-13A1.5 1.5 0 0 1 4 19.5v-13A1.5 1.5 0 0 1 5.5 5Z"/><path d="m9 14.5 2 2 4-4.5"/></svg></span>
         <div>
           <h2 id="t-tasks">오늘 마감 &amp; 우선 할 일</h2>
-          <div class="meta">우선 9건 · 오늘 마감 1건</div>
+          <div class="meta">우선 12건 · 오늘 마감 1건</div>
         </div>
         <div class="right"><span class="badge urgent">D-DAY 1</span></div>
       </div>
 
-      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">9</span></b></span><span id="progressNote">남은 9건</span></div>
-      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
+      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">12</span></b></span><span id="progressNote">남은 12건</span></div>
+      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
 
       <ul class="list" id="todoList">
-        <li class="item todo" id="item-t1" data-q="네이버 라운지 서포터즈 1기 활동비 주민등록번호 입력 정산 12-02">
-          <label class="check"><input type="checkbox" data-id="t1"><span class="box"></span></label>
+        <li class="item todo" id="item-t1" data-q="쿠팡 파트너스 인플루언서 포탈 사용 후기 영상 모집 12-03 마감 partners@coupang.com">
+          <label class="check"><input type="checkbox" data-id="d1203-1"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버 라운지 1기 서포터즈 활동비</h3><span class="chip urgent">D-DAY · 12-02</span></div>
-            <p>주민등록번호 입력 <b>오늘(12-02)</b>까지 — 미입력 시 지급 취소</p>
+            <div class="row"><h3>쿠팡 파트너스 후기 영상 모집</h3><span class="chip urgent">D-DAY · 12-03</span></div>
+            <p>12-02 10:34 수신 — 인플루언서 포탈 사용 후기 영상 모집, 지원 여부를 <b>오늘(12-03)</b>까지 결정</p>
           </div>
         </li>
-        <li class="item todo" id="item-t2" data-q="제이뷰주식회사 확인요청 레시피렌즈 v1.0 인계 검수 회신 github AlexRyu recipelens">
-          <label class="check"><input type="checkbox" data-id="t2"><span class="box"></span></label>
+        <li class="item todo" id="item-t2" data-q="티스토리 27회차 자율주행 원고 카카오 로그인 인증 볼트 발행 대기">
+          <label class="check"><input type="checkbox" data-id="d1203-2"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>티스토리 27회차 ‘자율주행’</h3><span class="chip soon">인증 대기</span></div>
+            <p>원고 완성 08:35 — &ldquo;차 3,000대에 8,240억&rdquo; 실증 13배 vs R&amp;D 43% 삭감<br>
+              카카오 로그인 볼트 일시 장애로 게시 대기 · 사진 4장·표 3개·태그 10개 준비 완료</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t3" data-q="네이버 블로그 임시저장 K리그2 PO 전망 타이베이 여행지 추천 사진 발행">
+          <label class="check"><input type="checkbox" data-id="d1203-3"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>네이버 블로그 임시저장 2편 발행</h3><span class="chip">2편 대기</span></div>
+            <p><b>K리그2 PO 전망</b>(12-02 22:35) · <b>타이베이 여행지 추천</b>(12-02 23:01) — 폰에서 사진 얹어 발행</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t4" data-q="숲나들e 1월 주말 추첨 오픈 알림 12-04">
+          <label class="check"><input type="checkbox" data-id="d1203-4"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>숲나들e 1월 주말 추첨</h3><span class="chip">12-04</span></div>
+            <p><b>12-04 09:00</b> 접수 오픈(12-09 18:00까지 · 발표 12-10 16:00) — 08:50 알림</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t5" data-q="네이버 라운지 서포터즈 1기 활동비 주민등록번호 입력 12-02 마감">
+          <label class="check"><input type="checkbox" data-id="d1203-5"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>네이버 라운지 1기 서포터즈 활동비</h3><span class="chip urgent">기한 경과</span></div>
+            <p>주민등록번호 입력 기한이 <b>12-02</b>였음 — 입력 처리 여부 확인 안 됨(미입력 시 지급 취소 안내)</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t6" data-q="네이버페이 고객확인제도 재이행 본인확인 12-09">
+          <label class="check"><input type="checkbox" data-id="d1203-6"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>네이버페이 고객확인제도 재이행</h3><span class="chip soon">~12-09</span></div>
+            <p>미이행 시 결제·송금·충전 제한</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t7" data-q="알리익스프레스 미작성 후기 네이처하이크 의자 12-13 만료">
+          <label class="check"><input type="checkbox" data-id="d1203-7"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>알리 미작성 후기 5건</h3><span class="chip">12-13</span></div>
+            <p>네이처하이크 의자 리뷰가 <b>12-13 만료</b>로 가장 급함 · 사진 후기 우선</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t8" data-q="동대구 광명 서울 KTX 12월 13일 16시 이후 성인 2매 예매">
+          <label class="check"><input type="checkbox" data-id="d1203-8"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>12-13 동대구 → 광명·서울 KTX</h3><span class="chip">12-13</span></div>
+            <p>16시 이후 성인 2매 — 철도고객센터(<b>1588-7788</b>, 08~20시)·네이버 기차·코레일톡 중 선택 대기</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t9" data-q="제이뷰주식회사 확인요청 레시피렌즈 v1.0 인계 검수 회신 github">
+          <label class="check"><input type="checkbox" data-id="d1203-9"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>제이뷰주식회사 ‘확인요청’ 회신</h3><span class="chip soon">회신 대기</span></div>
             <p>레시피렌즈 v1.0 인계 <b>1,100만 원</b>(공급가 1,000만 + 부가세 100만) 검수 확인 · GitHub ID <b>lsi307-create</b> 회신<br>
               <a href="https://github.com/AlexRyu/recipelens" target="_blank" rel="noopener">github.com/AlexRyu/recipelens</a></p>
           </div>
         </li>
-        <li class="item todo" id="item-t3" data-q="무니스마케팅 리프트 넥가드 블로그 체험단 회신 여부 결정">
-          <label class="check"><input type="checkbox" data-id="t3"><span class="box"></span></label>
+        <li class="item todo" id="item-t10" data-q="무니스마케팅 리프트 넥가드 블로그 체험단 회신 여부 결정">
+          <label class="check"><input type="checkbox" data-id="d1203-10"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>무니스마케팅 ‘리프트 넥가드’ 체험단</h3><span class="chip soon">결정</span></div>
             <p>제품 무상 · <b>원고료 없음</b> — 수령 후 3일 초안 · 5일 내 발행, 회신에 성함·연락처·블로그·배송지</p>
           </div>
         </li>
-        <li class="item todo" id="item-t4" data-q="네이버 블로그 임시저장 발행 타이베이 eSIM 야간매점 후기 슬픈 열대">
-          <label class="check"><input type="checkbox" data-id="t4"><span class="box"></span></label>
+        <li class="item todo" id="item-t11" data-q="한컴독스 한컴오피스 클라우드 명칭 변경 12-08">
+          <label class="check"><input type="checkbox" data-id="d1203-11"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버 블로그 오늘 2편째</h3><span class="chip">1/2</span></div>
-            <p>06:18 대만 eSIM 발행 완료(1/2) · 11-30 야간매점 후기도 발행 확인 — 2편째 주제만 정하면 바로 착수<br>&lt;슬픈 열대&gt; 후기는 임시저장함에서 사라져 발행·삭제 미확인</p>
+            <div class="row"><h3>한컴독스 → 한컴오피스 클라우드</h3><span class="chip">12-08</span></div>
+            <p>12-08부터 명칭·서비스 전환 — 앱·즐겨찾기·공유 링크 정리</p>
           </div>
         </li>
-        <li class="item todo" id="item-t5" data-q="네이버페이 고객확인제도 재이행 본인확인">
-          <label class="check"><input type="checkbox" data-id="t5"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>네이버페이 고객확인제도 재이행</h3><span class="chip soon">~12-09</span></div>
-            <p>미이행 시 결제·송금·충전 제한</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t6" data-q="숲나들e 1월 주말 추첨 오픈 알림 12-04">
-          <label class="check"><input type="checkbox" data-id="t6"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>숲나들e 1월 주말 추첨</h3><span class="chip">12-04</span></div>
-            <p><b>12-04 09:00</b> 접수 오픈(12-09 18:00까지 · 발표 12-10 16:00) — 08:50 알림 예정</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t7" data-q="알리익스프레스 미작성 후기 네이처하이크 의자 12-13 만료">
-          <label class="check"><input type="checkbox" data-id="t7"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>알리 미작성 후기 5건</h3><span class="chip">12-13</span></div>
-            <p>네이처하이크 의자 리뷰가 <b>12-13 만료</b>로 가장 급함 · 사진 후기 우선</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t8" data-q="동대구 광명 서울 KTX 12월 13일 전화 예매 네이버 예매">
-          <label class="check"><input type="checkbox" data-id="t8"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>12-13 동대구 → 광명·서울 KTX</h3><span class="chip">12-13</span></div>
-            <p>16시 이후 성인 2매 — 철도고객센터(<b>1588-7788</b>, 08~20시) 전화 예매나 네이버 예매 중 선택 대기</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t9" data-q="자동차데이터플랫폼 기관 메일 전환 12-31 bigdata-car">
-          <label class="check"><input type="checkbox" data-id="t9"><span class="box"></span></label>
+        <li class="item todo" id="item-t12" data-q="자동차데이터플랫폼 기관 메일 전환 12-31 bigdata-car">
+          <label class="check"><input type="checkbox" data-id="d1203-12"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>자동차데이터플랫폼 기관 메일 전환</h3><span class="chip">12-31</span></div>
             <p>2027-01-01부터 개인 메일 계정 이용 제한 — 기관 메일로 전환·등록</p>
@@ -594,18 +616,22 @@ ul.list{list-style:none;margin:0;padding:0}
       <div class="int-block" id="item-lfc">
         <div class="int-h">
           <span class="int-ic" style="color:#c8102e;background:var(--card-2)">LFC</span>
-          <h3>리버풀 FC 다음 경기</h3>
+          <h3>리버풀 FC 최근·다음 경기</h3>
           <span class="tagline">KST</span>
         </div>
         <div class="match">
           <span class="when"><b>12-03 (목)</b>04:30</span>
-          <span class="who">vs 선덜랜드 <small>안필드 · 새벽</small></span>
+          <span class="who">선덜랜드 2-1 승 <small>안필드 · Wirtz·Barcola</small></span>
         </div>
         <div class="match">
           <span class="when"><b>12-05 (토)</b>21:30</span>
-          <span class="who">vs 첼시 <small>스탬퍼드 브리지</small></span>
+          <span class="who">vs 첼시 <small>스탬퍼드 브리지 · 원정</small></span>
         </div>
-        <div class="event"><span class="dt">종료</span><span><b>MyLFC 리워드</b> 프로그램 종료 — 적립 포인트는 All Red 계정에 자동 보관</span></div>
+        <div class="match">
+          <span class="when"><b>12-13 (일)</b>00:00</span>
+          <span class="who">vs 리즈 <small>안필드</small></span>
+        </div>
+        <div class="event"><span class="dt">3위</span><span>선덜랜드전 승리로 <b>리그 3위</b> — Wirtz 선제골·Isidor 동점·Barcola 90+5′ 결승골</span></div>
       </div>
 
       <div class="int-block" id="item-auto">
@@ -615,6 +641,7 @@ ul.list{list-style:none;margin:0;padding:0}
           <!-- <span class="tagline">업무 연계</span> -->
         </div>
         <div class="event"><span class="dt">12-23</span><span><b>자율주행자동차법</b> 시행 — 무인차 사고 책임 기준</span></div>
+        <div class="event"><span class="dt">12-03</span><span><b>티스토리 27회차</b> — 자율주행 실증 13배 vs R&amp;D 43% 삭감 원고 완성, 게시 대기</span></div>
         <div class="event"><span class="dt">01-01</span><span><b>자동차데이터플랫폼</b> 개인 메일 계정 이용 제한</span></div>
       </div>
 
@@ -625,10 +652,11 @@ ul.list{list-style:none;margin:0;padding:0}
           <span class="tagline">스토브리그</span>
         </div>
         <p style="font-size:12.4px;color:var(--text-2);margin-top:7px;line-height:1.55;font-weight:500">
-          구자욱 FA 3파전(두산·SSG·삼성) 계속 추적 중 — 새 소식은 아침 브리핑에 정리합니다.
+          노시환은 MLB 포스팅 무산으로 한화 잔류가 확정됐고, 구자욱·원태인은 MLB 직장폐쇄 변수 속에 협상 중입니다.
         </p>
-        <div class="event"><span class="dt">12-02</span><span><b>노시환</b> MLB 포스팅 포기 — 한화 11년 307억 잔류 유력</span></div>
-        <div class="event"><span class="dt">FA</span><span><b>구자욱 FA</b> 두산 ‘구체적 금액’ vs SSG 올인</span></div>
+        <div class="event"><span class="dt">12-02</span><span><b>노시환</b> 포스팅 기간 마감 — 한화 11년 307억 잔류 확정</span></div>
+        <div class="event"><span class="dt">12-03</span><span><b>김도영</b> 내년 유격수 전환 — “수비와 타격 두 마리 토끼”</span></div>
+        <div class="event"><span class="dt">FA</span><span><b>구자욱·원태인</b> MLB 직장폐쇄로 국내 잔류 협상 급물살</span></div>
       </div>
     </section>
 
@@ -650,7 +678,7 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf naver">N</span>
         <div class="body">
           <div class="t"><h3>네이버 라운지<small>문화부이기자</small></h3><span class="chip auto">12/12</span></div>
-          <p>오늘 <b>12편 완주</b> · 누적 DB <b>335건</b>(프로필 489편) · 72개 라운지 <b>100%</b> 1편 이상</p>
+          <p>오늘 <b>12편 완주</b> · 누적 DB <b>347건</b>(프로필 501편) · 72개 라운지 <b>100%</b> 1편 이상</p>
           <div class="mini-bar"><i style="width:100%"></i></div>
         </div>
       </div>
@@ -659,7 +687,8 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf daum">D</span>
         <div class="body">
           <div class="t"><h3>다음 아고라<small>K리그이기자</small></h3><span class="chip auto">2/2</span></div>
-          <p>1회차 <b>한일전</b> U-17 0-3 완패 · 2회차 <b>오늘의 해외축구</b> 이강인 AIPS 아시아 최고</p>
+          <p>1회차 <b>오늘의K리그</b> 세징야 극적 동점골…대구, 5일 목동 PO · 2회차 <b>오늘의KBO</b> 김도영, 내년엔 유격수<br>
+            <a href="https://agorax.daum.net/content/01a238cb-7368-7306-83fa-752b5551a5c6" target="_blank" rel="noopener">1회차 글</a> · <a href="https://agorax.daum.net/content/01a238e5-b57e-791f-be5b-32f11f42eb64" target="_blank" rel="noopener">2회차 글</a></p>
           <div class="mini-bar"><i style="width:100%"></i></div>
         </div>
       </div>
@@ -668,7 +697,7 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf tistory">T</span>
         <div class="body">
           <div class="t"><h3>티스토리<small>AI이모씨</small></h3><span class="chip auto">26회차</span></div>
-          <p>오늘 <b>AI 트렌드</b> 편 발행 완료(08:41) · 누적 26편 — ‘모두의 AI’ 12-15 · 금융 AI 권한 3단계<br>
+          <p>오늘 27회차 <b>자율주행</b> 원고 완성(08:35) — 카카오 로그인 인증 대기 · 누적 26편<br>
             <a href="https://lsi307.tistory.com/26" target="_blank" rel="noopener">lsi307.tistory.com/26</a></p>
         </div>
       </div>
@@ -676,9 +705,9 @@ ul.list{list-style:none;margin:0;padding:0}
       <div class="auto-row">
         <span class="pf naver">B</span>
         <div class="body">
-          <div class="t"><h3>네이버 블로그<small>이모씨</small></h3><span class="chip">오늘 1/2</span></div>
-          <p>오늘 06:18 <b>대만 eSIM</b> 발행 · 11-30 <b>안양 야간매점</b> 후기 발행 — 2편째 주제 대기<br>
-            <a href="https://blog.naver.com/2merchant1/224500664596" target="_blank" rel="noopener">blog.naver.com/2merchant1/224500664596</a></p>
+          <div class="t"><h3>네이버 블로그<small>이모씨</small></h3><span class="chip">임시저장 2편</span></div>
+          <p>12-02 밤 <b>K리그2 PO 전망</b>·<b>타이베이 여행지 추천</b> 임시저장 — 폰에서 사진 얹어 발행 대기<br>
+            <a href="https://blog.naver.com/2merchant1" target="_blank" rel="noopener">blog.naver.com/2merchant1</a></p>
         </div>
       </div>
 
@@ -755,7 +784,7 @@ ul.list{list-style:none;margin:0;padding:0}
 
   <p class="foot">
     피클이 <b>매일 08:45</b>에 메일·발행 로그·배송·일정을 훑어 정리해 두는 비서실입니다.<br>
-    마지막 갱신 <b>2026.12.02 (수) 08:50 KST</b>
+    마지막 갱신 <b>2026.12.03 (목) 08:50 KST</b> · 구글 캘린더 커넥터 502로 일정은 확인된 경기·마감만 반영
   </p>
 </div>
 
