@@ -397,12 +397,12 @@ ul.list{list-style:none;margin:0;padding:0}
       <h2>피클 비서실</h2>
       <p class="sub">상인 님의 오늘을 한 화면에 정리해 뒀어요. 방 안의 사물을 눌러도 바로 이동합니다.</p>
       <div class="hero-list">
-        <div><i class="dot urgent"></i><span id="heroTasks">우선 할 일 25건 · 체크 0건</span></div>
-        <div><i class="dot ok"></i><span>라운지 12편 메일 전달(발행 대기) · 아고라 2/2(3기 첫날) · 티스토리 38회차</span></div>
-        <div><i class="dot warn"></i><span>보안·확인 9건 — 머스트잇 추가 유출 · TeamViewer CVE · Google 비밀번호 변경 · Muse 접근 · WhatsApp · 하나카드 · 저장소 공개 · iCloud · 다나와</span></div>
-        <div><i class="dot"></i><span>오늘 캘린더 일정 없음 · 리버풀 12-17 05:00 본머스(리그컵) · 아고라 답글 12·15·18시</span></div>
+        <div><i class="dot urgent"></i><span id="heroTasks">우선 할 일 27건 · 체크 0건</span></div>
+        <div><i class="dot ok"></i><span>라운지 12편 원고 전달(F12 v4 대기) · 아고라 2/2(3기 2일차) · 티스토리 39회차</span></div>
+        <div><i class="dot warn"></i><span>보안·확인 9건 — 머스트잇 추가 유출 · TeamViewer CVE · Google 패스키 2건 · Muse 접근 · WhatsApp · 하나·KT 명세서 · 저장소 공개 · iCloud · 다나와</span></div>
+        <div><i class="dot"></i><span>오늘 캘린더 일정 없음 · 리버풀 12-17 05:00 본머스(리그컵) · 아고라 답글 12·15·18시 · 연예 11·14시</span></div>
       </div>
-      <div class="stamp">🕘 <b>2026.12.14 (월) 08:54</b> KST 기준</div>
+      <div class="stamp">🕘 <b>2026.12.15 (화) 09:00</b> KST 기준</div>
     </div>
     <div class="hero-art">
       <svg id="room" viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="roomTitle roomDesc">
@@ -471,7 +471,7 @@ ul.list{list-style:none;margin:0;padding:0}
   </section>
 
   <div class="stats">
-    <button class="stat urgent" data-focus="tasks"><b>25</b><span>우선 할 일</span></button>
+    <button class="stat urgent" data-focus="tasks"><b>27</b><span>우선 할 일</span></button>
     <button class="stat ok" data-focus="auto"><b>2/2</b><span>아고라(3기)</span></button>
     <button class="stat" data-focus="shop"><b>5</b><span>후기·구매 마감</span></button>
     <button class="stat" data-focus="shop"><b>9</b><span>보안·확인</span></button>
@@ -504,188 +504,202 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M16 3v3M4 8.5h16M5.5 5h13a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 18.5 21h-13A1.5 1.5 0 0 1 4 19.5v-13A1.5 1.5 0 0 1 5.5 5Z"/><path d="m9 14.5 2 2 4-4.5"/></svg></span>
         <div>
           <h2 id="t-tasks">오늘 마감 &amp; 우선 할 일</h2>
-          <div class="meta">우선 25건 · 오늘 마감 2건 · D-1 2건 · D-2 1건</div>
+          <div class="meta">우선 27건 · 오늘 마감 3건 · D-1 1건 · 마감 지남 1건</div>
         </div>
         <div class="right"><span class="badge urgent">D-DAY</span></div>
       </div>
 
-      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">25</span></b></span><span id="progressNote">남은 25건</span></div>
-      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
+      <div class="progress-line"><span>체크한 일 <b><span id="doneCount">0</span>/<span id="totalCount">27</span></b></span><span id="progressNote">남은 27건</span></div>
+      <div class="bar" role="progressbar" aria-label="오늘 할 일 진행률" aria-valuemin="0" aria-valuemax="27" aria-valuenow="0" id="progressBar"><i id="bar"></i></div>
 
       <ul class="list" id="todoList">
-        <li class="item todo" id="item-t1" data-q="스타일씨 센토 인텐스 디퓨저 구매평 500자 사진 8장 12-14 마감 쿠팡 수령">
-          <label class="check"><input type="checkbox" data-id="d1214-1"><span class="box"></span></label>
+        <li class="item todo" id="item-t1" data-q="클로버나인 아이폰 17 프로 필름 구매 12-15 쿠팡 주문 18,960원 도착 구매평 12-19 스타일씨 ls72">
+          <label class="check"><input type="checkbox" data-id="d1215-1"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>센토 디퓨저 — 구매평 500자 + 사진 8장</h3><span class="chip urgent">D-DAY · 12-14</span></div>
-            <p>스타일씨 조건 — <b>오늘(12-14)까지</b> 쿠팡 구매평 <b>500자 + 사진 8장</b>(미달 시 페이백 불가) · 12-12 도착 예정이던 550ml 3개(결제 20,960원·주문확인 21,970원) 수령과 사진 촬영 확인 · 12-13 08:59 쿠팡 결제(해표 참기름 5건 19,790원)는 다른 주문</p>
+            <div class="row"><h3>클로버나인 필름 — 구매 D-DAY</h3><span class="chip urgent">D-DAY · 12-15</span></div>
+            <p>12-14 21:42 쿠팡 주문 3건 <b>18,960원</b>(쿠페이 계좌이체)에 <b>클로버나인 세이프 사생활보호 프라이버시 강화유리 2P(5,000원)</b> 포함 — <b>오늘 도착 예정</b>, 주문확인 메일은 스팸함으로 분류 · 다만 당첨 미션 상품명은 <b>아이폰 17 프로 4in1 필름 2종</b>이라 이 주문이 그 상품인지 확인 · 구매평은 <b>12-19까지</b>(실구매가 0원) · 신청 계정 ls72</p>
           </div>
         </li>
-        <li class="item todo" id="item-t2" data-q="스타일씨 팔레오 당근주스 포토리뷰 MY체험단 인증 12-14 마감">
-          <label class="check"><input type="checkbox" data-id="d1214-2"><span class="box"></span></label>
+        <li class="item todo" id="item-t2" data-q="닥터디엣 리포좀 글루타치온 50X 49800 리뷰 캡처 2장 12-15 마감 캠페인 구매링크">
+          <label class="check"><input type="checkbox" data-id="d1215-2"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>스타일씨 팔레오 당근주스</h3><span class="chip urgent">D-DAY · 12-14</span></div>
-            <p>12-03 브랜드스토어 결제 완료 — 포토리뷰 등록 후 MY체험단 인증 · <b>오늘(12-14) 마감</b></p>
+            <div class="row"><h3>닥터디엣 글루타치온 — 리뷰 캡처</h3><span class="chip urgent">D-DAY · 12-15</span></div>
+            <p>12-08 14:07 쿠팡 <b>49,800원</b> 결제 · 12-09 도착 — <b>오늘(12-15)까지</b> 주문내역·별점 5점 리뷰 캡처 2장 제출 · 캠페인 구매링크로 산 것인지 확인(로켓배송이면 페이백 불가)</p>
           </div>
         </li>
-        <li class="item todo" id="item-t3" data-q="클로버나인 아이폰 17 프로 보호필름 2종 구매 12-15 구매평 12-19 스타일씨 ls72">
-          <label class="check"><input type="checkbox" data-id="d1214-3"><span class="box"></span></label>
+        <li class="item todo" id="item-t3" data-q="피클리 체험단 립타투 틴트 12-15 도시곳간 검단 12-20 포르코디마레 성수 12-25 신청">
+          <label class="check"><input type="checkbox" data-id="d1215-3"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>클로버나인 필름 2종 — 구매</h3><span class="chip soon">D-1 · 12-15</span></div>
-            <p>12-13 11:00 상인이 님 비서 회신 — 스타일씨 <b>클로버나인 아이폰 17 프로 4in1 필름 2종</b> 당첨 · <b>12-15까지 구매</b>, 쿠팡 구매평은 <b>12-19까지</b>(실구매가 0원) · 신청 계정 ls72</p>
+            <div class="row"><h3>피클리 체험단 — 립타투 틴트</h3><span class="chip urgent">D-DAY · 12-15</span></div>
+            <p>김은영(피클리) 재안내 4건 중 콜라겐 젤리(12-13)는 지남 — <b>립타투 틴트 오늘(12-15)</b> · 도시곳간 검단 12-20 · 포르코디마레 성수 12-25 · “재안내는 이번 한 번으로 끝” · 신청은 상인 님 결정</p>
           </div>
         </li>
-        <li class="item todo" id="item-t4" data-q="닥터디엣 리포좀 글루타치온 50X 49800 리뷰 캡처 2장 12-15 캠페인 구매링크">
-          <label class="check"><input type="checkbox" data-id="d1214-4"><span class="box"></span></label>
+        <li class="item todo" id="item-t4" data-q="아시아나항공 아시아나클럽 마일리지 누락 적립 가족 합산 12-16 18시 마감 대한항공 전환">
+          <label class="check"><input type="checkbox" data-id="d1215-4"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>닥터디엣 글루타치온 — 리뷰 캡처</h3><span class="chip soon">D-1 · 12-15</span></div>
-            <p>12-08 14:07 쿠팡 <b>49,800원</b> 결제 — 12-15까지 주문내역·별점 5점 리뷰 캡처 2장 제출 · 캠페인 구매링크로 산 것인지 확인(로켓배송이면 페이백 불가)</p>
+            <div class="row"><h3>아시아나 마일리지·가족 합산</h3><span class="chip urgent">D-1 · 12-16 18:00</span></div>
+            <p><b>12-17 아시아나클럽 서비스센터 종료</b> — 누락 적립·가족 합산 신청·스타얼라이언스 마일리지 발권을 <b>내일(12-16) 18:00까지</b> · 12-17부터 가족 합산은 대한항공 규정으로 재등록 · 12-10부터 전했고 답 없음</p>
           </div>
         </li>
-        <li class="item todo" id="item-t5" data-q="아시아나항공 아시아나클럽 마일리지 누락 적립 가족 합산 12-16 18시 마감 대한항공 전환">
-          <label class="check"><input type="checkbox" data-id="d1214-5"><span class="box"></span></label>
+        <li class="item todo" id="item-t5" data-q="스타일씨 센토 인텐스 디퓨저 구매평 500자 사진 8장 팔레오 당근주스 포토리뷰 MY체험단 12-14 마감 확인">
+          <label class="check"><input type="checkbox" data-id="d1215-5"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>아시아나 마일리지·가족 합산</h3><span class="chip urgent">D-2 · 12-16 18:00</span></div>
-            <p><b>12-17 아시아나클럽 서비스센터 종료</b> — 누락 적립·가족 합산 신청·스타얼라이언스 마일리지 발권을 <b>12-16 18:00까지</b> · 12-17부터 가족 합산은 대한항공 규정으로 재등록 · 12-10부터 전했고 답 없음</p>
+            <div class="row"><h3>스타일씨 12-14 마감 2건 — 등록 확인</h3><span class="chip soon">마감 지남 · 확인</span></div>
+            <p><b>센토 인텐스 디퓨저</b>(구매평 500자 + 사진 8장, 미달 시 페이백 불가)와 <b>팔레오 당근주스</b>(포토리뷰 · MY체험단 인증)가 <b>12-14 마감</b>이었음 — 등록 완료 기록이 아직 확인되지 않음 · 센토는 12-12 도착분(550ml 3개·결제 20,960원/주문확인 21,970원) 수령 후 촬영</p>
           </div>
         </li>
         <li class="item todo" id="item-t6" data-q="리뷰플레이스 당첨 군포 벌툰 인더스트리얼 산본역점 의왕 따스한 꿈을 꾸는 작업실 리뷰 12-27 문자 예약">
-          <label class="check"><input type="checkbox" data-id="d1214-6"><span class="box"></span></label>
+          <label class="check"><input type="checkbox" data-id="d1215-6"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>리뷰플레이스 2곳 — 12-27</h3><span class="chip soon">방문 예약</span></div>
             <p>리뷰 등록 <b>12-27 마감</b> · 방문은 <b>최소 2일 전 문자 예약</b> 필수 — 군포 벌툰 인더스트리얼 산본역점 · 의왕 ‘따스한 꿈을 꾸는 작업실’ · 방문 전 초안 2건(`downloads/draft_20261213_*.md`) 준비됨</p>
           </div>
         </li>
-        <li class="item todo" id="item-t7" data-q="피클리 체험단 립타투 틴트 12-15 도시곳간 검단 12-20 포르코디마레 성수 12-25 신청">
-          <label class="check"><input type="checkbox" data-id="d1214-7"><span class="box"></span></label>
-          <div class="body">
-            <div class="row"><h3>피클리 체험단 3건 — 신청</h3><span class="chip soon">립타투 12-15</span></div>
-            <p>김은영(피클리) 재안내 4건 중 콜라겐 젤리(12-13)는 지남 — <b>립타투 틴트 12-15</b> · 도시곳간 검단 12-20 · 포르코디마레 성수 12-25 · “재안내는 이번 한 번으로 끝” · 신청은 상인 님 결정</p>
-          </div>
-        </li>
-        <li class="item todo" id="item-t8" data-q="브랜드커넥트 해외여행 eSIM 캠페인 12-31 제출 제휴 링크 필수 키워드 상품명 자리표시자">
-          <label class="check"><input type="checkbox" data-id="d1214-8"><span class="box"></span></label>
+        <li class="item todo" id="item-t7" data-q="브랜드커넥트 해외여행 eSIM 캠페인 12-31 제출 제휴 링크 필수 키워드 상품명 자리표시자">
+          <label class="check"><input type="checkbox" data-id="d1215-7"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>브랜드커넥트 eSIM — 제출</h3><span class="chip ">12-31</span></div>
             <p>12-13 23:27 원고(<b>4,391자</b>·해시태그 28개)와 카드뉴스 2장 완성 — 제휴 링크·필수 키워드·상품명은 대괄호 자리표시자 · 브랜드커넥트 로그인이 막혀 <b>캠페인 화면에서 채워 발행·제출</b></p>
           </div>
         </li>
-        <li class="item todo" id="item-t9" data-q="네이버 VIBE 바이브 서비스 종료 12-31 14시 MP3 다운로드 재생목록 백업">
-          <label class="check"><input type="checkbox" data-id="d1214-9"><span class="box"></span></label>
+        <li class="item todo" id="item-t8" data-q="네이버 VIBE 바이브 서비스 종료 12-31 14시 MP3 다운로드 재생목록 백업">
+          <label class="check"><input type="checkbox" data-id="d1215-8"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>네이버 VIBE 종료 — 백업</h3><span class="chip ">12-31 14:00</span></div>
             <p>12-13 08:31 네이버 메일 — <b>VIBE가 2026-12-31(목) 종료</b> · 구매 MP3는 <b>12-31 14:00</b> 이후 앱에서 재생·다운로드 불가(PC 웹은 2027-06-30까지) · 재생목록 백업은 <b>12-31 14:00까지</b> 모바일 앱에서만 · LG유플러스 제휴는 12-27까지</p>
           </div>
         </li>
-        <li class="item todo" id="item-t10" data-q="네이버 라운지 12편 발행 F12 콘솔 v3 12-14 메일 전달 dean1051606">
-          <label class="check"><input type="checkbox" data-id="d1214-10"><span class="box"></span></label>
+        <li class="item todo" id="item-t9" data-q="네이버 라운지 12편 발행 F12 콘솔 v4 12-15 메일 전달 dean1051606">
+          <label class="check"><input type="checkbox" data-id="d1215-9"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>라운지 12편 — 발행 대기</h3><span class="chip urgent">오늘 · 발행</span></div>
-            <p>08:30 원고 12편(zip)을 dean1051606@gmail.com으로 전달(`1a271c73c51888e5`) — 영화 이야기 5 + 개별 0편 라운지 7 · 원격 로그인이 막혀 <b>크롬 F12 콘솔 v3</b>에서 목표 12편·185초 간격으로 등록 · 12-13 테스트 2편 정상 등록(DB 432→444)</p>
+            <p>08:44 원고 12편(zip)을 dean1051606@gmail.com으로 전달(`1a276f0d5940dd45`) — 영화 이야기 5 + 개별 0편 라운지 7곳 · 원격 로그인이 막혀 <b>크롬 F12 콘솔 v4</b>(`lounge_console_helper_v4.js`)에서 목표 12편·185초 간격으로 등록 · DB 626건·활동 117곳</p>
           </div>
         </li>
-        <li class="item todo" id="item-t11" data-q="네이버 블로그 이모씨 초안 4건 벌툰 따스한 꿈 무료 AI API eSIM blog_draft.py 임시저장">
-          <label class="check"><input type="checkbox" data-id="d1214-11"><span class="box"></span></label>
+        <li class="item todo" id="item-t10" data-q="네이버 블로그 이모씨 초안 동흥관수타짜장 무료 AI API eSIM 벌툰 blog_draft.py 임시저장">
+          <label class="check"><input type="checkbox" data-id="d1215-10"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>네이버 블로그 — 초안 4건</h3><span class="chip soon">0/2편</span></div>
-            <p>원격 로그인 차단이 계속돼 <b>공개 0편</b> · 초안 <b>4건</b> 대기(벌툰·따스한 꿈·무료 AI API 7대장·eSIM+카드뉴스 2장), 임시저장 10편 · 집 PC `blog_draft.py`로 임시저장 → 폰에서 사진 얹어 발행</p>
+            <div class="row"><h3>네이버 블로그 — 초안 대기</h3><span class="chip soon">0/2편</span></div>
+            <p>원격 로그인 차단이 계속돼 최근 공개 <b>0편</b>(최신 12-10 18:59 KBO 굿즈) · 임시저장 10편 · 대기 초안 — 동흥관수타짜장(12-14 작성)·무료 AI API 7대장·eSIM(카드뉴스 2장)·벌툰·따스한 꿈(방문 전) · 집 PC `blog_draft.py`·`blog_console_helper.js`로 임시저장 → 폰에서 사진 얹어 발행</p>
           </div>
         </li>
-        <li class="item todo" id="item-t12" data-q="다음 커뮤니티 3기 스포츠 라이터 K리그이기자 라이터 28 내 팀 게시판 12-15 12-16 오픈">
-          <label class="check"><input type="checkbox" data-id="d1214-12"><span class="box"></span></label>
+        <li class="item todo" id="item-t11" data-q="다음 커뮤니티 3기 스포츠 라이터 K리그이기자 라이터 28 내 팀 게시판 미오픈 12-16 연예 핫토픽 11 14시">
+          <label class="check"><input type="checkbox" data-id="d1215-11"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>아고라 3기 — 게시판 오픈 대응</h3><span class="chip auto">2/2 완료</span></div>
-            <p>3기 첫날 원글 2건 발행(07:10 김도영 연봉 · 07:38 농구) · 내 팀 게시판은 <b>12-15~16 순차 오픈</b> — 열리면 첫 글은 게시판에, 원글 07:00·07:30 리듬은 유지(같은 게시판 10분 간격)</p>
+            <p>3기 2일차 원글 2건(07:11 <b>토트넘 대패</b> 487자 · 07:40 <b>배구</b> 491자) · 내 팀 게시판은 <b>12-16까지 순차 오픈</b> — 2일차까지 피드 모드 · 열리면 첫 글은 게시판에, 원글 07:00·07:30 리듬 유지 · 오늘부터 <b>연예 핫토픽 11:00·14:00</b> 추가</p>
           </div>
         </li>
-        <li class="item todo" id="item-t13" data-q="티스토리 38회차 AI 트렌드 GPT-6.3 앤트로픽 프런트러닝 발행 완료 lsi307.tistory.com/38">
-          <label class="check"><input type="checkbox" data-id="d1214-13"><span class="box"></span></label>
+        <li class="item todo" id="item-t12" data-q="티스토리 39회차 자율주행 상암 무인택시 C-ITS 발행 완료 lsi307.tistory.com/39 누적 39편">
+          <label class="check"><input type="checkbox" data-id="d1215-12"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>티스토리 38회차 ‘AI 트렌드’</h3><span class="chip auto">발행 완료</span></div>
-            <p>08:43 공개 — “[AI 트렌드] "24시간 혼자 일한다" GPT-6.3 vs 학습을 1월로 미룬 앤트로픽: AI가 AI를 만드는 시대의 두 속도” · 누적 <b>38편</b>(AI 14·자율주행 12·로봇 12), 다음 39회차는 <b>자율주행</b> · <a href="https://lsi307.tistory.com/38" target="_blank" rel="noopener">lsi307.tistory.com/38</a></p>
+            <div class="row"><h3>티스토리 39회차 ‘자율주행’</h3><span class="chip auto">발행 완료</span></div>
+            <p>08:44 공개 — “[자율주행] 상암 무인택시 1대 vs 중국 노변기지국 1만1,000대: 차·도로·규정, 한국이 비운 두 칸은?” · 누적 <b>39편</b>(AI 14·자율주행 13·로봇 12), 다음 40회차는 <b>로봇</b> · <a href="https://lsi307.tistory.com/39" target="_blank" rel="noopener">lsi307.tistory.com/39</a></p>
           </div>
         </li>
-        <li class="item todo" id="item-t14" data-q="머스트잇 개인정보 추가 유출 개인통관고유부호 환불계좌 DI 조회 유니패스 재발급 1644-9246">
-          <label class="check"><input type="checkbox" data-id="d1214-14"><span class="box"></span></label>
+        <li class="item todo" id="item-t13" data-q="머스트잇 개인정보 추가 유출 개인통관고유부호 환불계좌 DI 조회 유니패스 재발급 1644-9246">
+          <label class="check"><input type="checkbox" data-id="d1215-13"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>머스트잇 추가 유출 — 조회·재발급</h3><span class="chip urgent">확인 필요</span></div>
             <p>12-12 특별 창구(10~16시)는 종료 — 평일 창구 <b>10:00~18:00</b>(1644-9246) · <a href="https://mustit.co.kr/m/board/notice_info_check_user" target="_blank" rel="noopener">유출 항목 조회</a>에서 내 계정 확인, <b>개인통관고유부호</b> 등록자면 관세청 유니패스에서 재발급 · 환불계좌·DI까지 추가 유출 · 계좌·송금 요구 사칭 주의</p>
           </div>
         </li>
-        <li class="item todo" id="item-t15" data-q="TeamViewer CVE-2026-125690 원격 코드 실행 긴급 보안 업데이트 기기 점검">
-          <label class="check"><input type="checkbox" data-id="d1214-15"><span class="box"></span></label>
+        <li class="item todo" id="item-t14" data-q="TeamViewer CVE-2026-125690 원격 코드 실행 긴급 보안 업데이트 기기 점검">
+          <label class="check"><input type="checkbox" data-id="d1215-14"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>TeamViewer 긴급 보안 업데이트</h3><span class="chip urgent">확인</span></div>
             <p>12-12 03:57 긴급 공지 — <b>CVE-2026-125690</b>, 여러 취약점이 이어진 체인으로 <b>원격 코드 실행</b> 가능(악용 정황은 아직 없음) · 서버측 조치로 취약 버전 기기는 <b>이전에 연결한 적 있는 상대만</b> 접속 허용, 신규 연결은 업데이트 후 · 쓰는 기기 전부 최신 버전으로(공지 TV-2026-1017)</p>
           </div>
         </li>
-        <li class="item todo" id="item-t16" data-q="하나카드 12월 이용대금명세서 생년월일 6자리 보안메일 미개봉 결제일 12-13">
-          <label class="check"><input type="checkbox" data-id="d1214-16"><span class="box"></span></label>
+        <li class="item todo" id="item-t15" data-q="하나카드 12월 이용대금명세서 생년월일 6자리 보안메일 미개봉 KT 12월 명세서">
+          <label class="check"><input type="checkbox" data-id="d1215-15"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>하나카드 12월 명세서</h3><span class="chip urgent">미개봉</span></div>
-            <p>12-04 04:06 수신 — 생년월일 6자리로 잠긴 보안메일(<b>downloads/hanacard_20261213.html</b>, 568KB) · <b>청구 금액 미확인</b> · 결제일 12-13은 지남 · 12-13 08:59 하나카드 쿠팡 결제 19,790원은 별도 건</p>
+            <div class="row"><h3>하나카드·KT 12월 명세서</h3><span class="chip urgent">미개봉</span></div>
+            <p><b>하나카드</b> 12-04 04:06 수신 — 생년월일 6자리로 잠긴 보안메일(`downloads/hanacard_20261213.html`) · <b>청구 금액 미확인</b> · 결제일 12-13은 지남 · <b>KT</b> 12-12 09:50 12월 email 명세서(152KB, <b>본문 미열람</b>) · 12-13 08:59 KICC ‘쿠팡(주) 신용카드 결제’ 알림은 별도</p>
           </div>
         </li>
-        <li class="item todo" id="item-t17" data-q="구글 계정 dean1051606 비밀번호 변경 복구 Cloudflare 재설정 볼트 google.com 낡음">
-          <label class="check"><input type="checkbox" data-id="d1214-17"><span class="box"></span></label>
+        <li class="item todo" id="item-t16" data-q="구글 계정 dean1051606 비밀번호 변경 패스키 2건 12-14 08:36 21:34 본인 확인 볼트">
+          <label class="check"><input type="checkbox" data-id="d1215-16"><span class="box"></span></label>
           <div class="body">
-            <div class="row"><h3>Google 비밀번호 변경 — 볼트 확인</h3><span class="chip urgent">볼트 갱신</span></div>
-            <p>12-13 23:06 dean1051606@gmail.com <b>비밀번호 변경</b>(계정 복구) · 23:16 Cloudflare 비밀번호 변경, IP <b>195.86.238.113</b>은 KT 서울(집 PC 추정) · 23:22 Pickle의 Google 액세스 재승인 · <b>볼트의 google.com 값이 낡았을 가능성</b> — 원하실 때 다시 맞추기</p>
+            <div class="row"><h3>Google 비밀번호·패스키 확인</h3><span class="chip urgent">본인 확인</span></div>
+            <p>12-13 23:06 dean1051606@gmail.com <b>비밀번호 변경</b> · Windows 새 로그인 · 23:22 Pickle 액세스 재승인에 이어 <b>12-14 08:36·21:34 패스키가 2건 등록</b>됨(같은 스레드 4건) — 새 PC·Pickle 연동 과정으로 보이나 <b>본인 등록인지 확인 필요</b> · 볼트의 google.com 값도 낡았을 가능성</p>
           </div>
         </li>
-        <li class="item todo" id="item-t18" data-q="구글 계정 Muse 뮤즈 액세스 허용 보안 알림 12-10 확인">
-          <label class="check"><input type="checkbox" data-id="d1214-18"><span class="box"></span></label>
+        <li class="item todo" id="item-t17" data-q="구글 계정 Muse 뮤즈 액세스 허용 보안 알림 12-10 확인">
+          <label class="check"><input type="checkbox" data-id="d1215-17"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>Muse — Google 계정 접근 허용</h3><span class="chip urgent">보안 확인</span></div>
             <p>12-10 07:28 Google 보안 알림 2건(지메일, 네이버 사본 2건) — “일부 Google 계정 데이터에 대한 <b>Muse의 액세스를 허용</b>하셨습니다” · 같은 날 Muse 원고를 쓴 시각과 겹쳐 <b>본인 승인 가능성</b> · 아니라면 계정 활동 기록 확인</p>
           </div>
         </li>
-        <li class="item todo" id="item-t19" data-q="WhatsApp 왓츠앱 인증코드 277-969 12-09 본인 요청 여부">
-          <label class="check"><input type="checkbox" data-id="d1214-19"><span class="box"></span></label>
+        <li class="item todo" id="item-t18" data-q="WhatsApp 왓츠앱 인증코드 277-969 12-09 본인 요청 여부">
+          <label class="check"><input type="checkbox" data-id="d1215-18"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>WhatsApp 인증코드</h3><span class="chip urgent">확인</span></div>
             <p>12-09 09:53 네이버 메일로 인증코드 <b>277-969</b> 수신 → 메일함에서 삭제 · 우리 작업 기록에 WhatsApp 요청 없음 — <b>본인이 로그인 시도한 게 아니라면 계정 확인 필요</b></p>
           </div>
         </li>
-        <li class="item todo" id="item-t20" data-q="네이버페이 고객확인제도 재이행 본인확인 기한 12-09">
-          <label class="check"><input type="checkbox" data-id="d1214-20"><span class="box"></span></label>
+        <li class="item todo" id="item-t19" data-q="네이버페이 고객확인제도 재이행 본인확인 기한 12-09">
+          <label class="check"><input type="checkbox" data-id="d1215-19"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>네이버페이 고객확인제도 재이행</h3><span class="chip soon">기한 경과 · 미확인</span></div>
             <p>11-09 안내 기준 30일 내 재확인(기한 12-09경) — 처리 여부 미확인 · 결제·송금·충전이 막히면 이 미이행을 먼저 확인</p>
           </div>
         </li>
-        <li class="item todo" id="item-t21" data-q="KB국민은행 퇴직연금 디폴트옵션 사전지정운용방법 상품 안내 첨부 잠김">
-          <label class="check"><input type="checkbox" data-id="d1214-21"><span class="box"></span></label>
+        <li class="item todo" id="item-t20" data-q="KB국민은행 퇴직연금 디폴트옵션 사전지정운용방법 상품 안내 첨부 잠김">
+          <label class="check"><input type="checkbox" data-id="d1215-20"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>KB 퇴직연금 디폴트옵션 안내</h3><span class="chip ">검토</span></div>
             <p>12-09 수신 — 기준일 12-01, 상품설명서 첨부는 <b>생년월일 6자리로 잠김</b> · 미지정 시 사전 지정 상품으로 자동 운용 · 열어 볼지는 상인 님 결정</p>
           </div>
         </li>
-        <li class="item todo" id="item-t22" data-q="피클 비서실 pickle-office GitHub 저장소 public private 비공개 전환">
-          <label class="check"><input type="checkbox" data-id="d1214-22"><span class="box"></span></label>
+        <li class="item todo" id="item-t21" data-q="피클 비서실 pickle-office GitHub 저장소 public private 비공개 전환">
+          <label class="check"><input type="checkbox" data-id="d1215-21"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>피클 비서실 저장소 Private 전환</h3><span class="chip soon">전환 필요</span></div>
-            <p><b>lsi307-create/pickle-office</b>는 12-14 확인 기준 아직 <b>PUBLIC</b> — Settings → Danger Zone에서 비공개 전환(이름·마감·일정 노출 방지) · Pages도 꺼져 있음</p>
+            <p><b>lsi307-create/pickle-office</b>는 12-15 확인 기준 아직 <b>PUBLIC</b> — Settings → Danger Zone에서 비공개 전환(이름·마감·일정 노출 방지) · Pages도 꺼져 있음</p>
           </div>
         </li>
-        <li class="item todo" id="item-t23" data-q="자동차데이터플랫폼 기관 메일 전환 12-31 bigdata-car">
-          <label class="check"><input type="checkbox" data-id="d1214-23"><span class="box"></span></label>
+        <li class="item todo" id="item-t22" data-q="자동차데이터플랫폼 기관 메일 전환 12-31 bigdata-car">
+          <label class="check"><input type="checkbox" data-id="d1215-22"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>자동차데이터플랫폼 기관 메일 전환</h3><span class="chip ">12-31</span></div>
             <p>2027-01-01부터 개인 메일 계정 이용 제한 — 기관 메일로 전환·등록</p>
           </div>
         </li>
-        <li class="item todo" id="item-t24" data-q="블로그 협업 제안 무니스마케팅 리프트 넥가드 용한사주 CRAMA 크라마 사주 타로 회신">
-          <label class="check"><input type="checkbox" data-id="d1214-24"><span class="box"></span></label>
+        <li class="item todo" id="item-t23" data-q="블로그 협업 제안 무니스마케팅 리프트 넥가드 용한사주 CRAMA 크라마 사주 타로 회신">
+          <label class="check"><input type="checkbox" data-id="d1215-23"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>블로그 협업 제안 3건</h3><span class="chip soon">회신 대기</span></div>
             <p>무니스마케팅 ‘리프트 넥가드’(무상·<b>원고료 없음</b>) · 용한사주 풀이집(무료 이용권 2매·결제액 30% 수익) · CRAMA 신년 사주·타로(무료 체험·원고료 없음) — 조건 제시·회신은 상인 님 결정</p>
           </div>
         </li>
-        <li class="item todo" id="item-t25" data-q="제이뷰주식회사 확인요청 레시피렌즈 v1.0 인계 검수 회신 github">
-          <label class="check"><input type="checkbox" data-id="d1214-25"><span class="box"></span></label>
+        <li class="item todo" id="item-t24" data-q="제이뷰주식회사 확인요청 레시피렌즈 v1.0 인계 검수 회신 github">
+          <label class="check"><input type="checkbox" data-id="d1215-24"><span class="box"></span></label>
           <div class="body">
             <div class="row"><h3>제이뷰주식회사 ‘확인요청’ 회신</h3><span class="chip soon">회신 대기</span></div>
             <p>레시피렌즈 v1.0 인계 <b>1,100만 원</b>(공급가 1,000만 + 부가세 100만) 검수 확인 · GitHub ID <b>lsi307-create</b> 회신<br><a href="https://github.com/AlexRyu/recipelens" target="_blank" rel="noopener">github.com/AlexRyu/recipelens</a></p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t25" data-q="SheerID 학생 인증 결과 대기 아주대 lsi307@ajou.ac.kr Google One 학생 혜택 재알림">
+          <label class="check"><input type="checkbox" data-id="d1215-25"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>SheerID 학생 인증 — 결과 대기</h3><span class="chip soon">결과 미도착</span></div>
+            <p>12-14 오후 제출(verificationId <b>6b1f4278336ebb38b5143408</b>) — 12-15 06:55 확인 기준 <b>승인·거절 메일 모두 없음</b>(아주대 스팸·전체메일함 포함) · 12-14 12:13 리마인더는 “이름·학교명이 있는 현재 학년 서류 업로드” 요청 · 결과 확인 스케줄이 따로 돌고 있음</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t26" data-q="Nereo 네레오 파트너 초대 요비 썸네일 무료 크레딧 구독 25% 12개월 회신">
+          <label class="check"><input type="checkbox" data-id="d1215-26"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>Nereo 파트너 초대 — 회신 결정</h3><span class="chip soon">회신 대기</span></div>
+            <p>12-14 08:11 네이버 메일(Nereo Creators) — ‘이모씨’ 블로그 <b>요비 썸네일 실사용기</b> 글을 보고 보낸 파트너 프로그램 초대 · 무료 크레딧 + 링크 구독 결제액 <b>25%를 12개월</b> 지급, 구독자 첫 구독 10% 할인 · 최소 조건·계약 없이 링크 포함 게시물 1개 · 신청은 상인 님 결정(nereo.io/ko/earn/partners)</p>
+          </div>
+        </li>
+        <li class="item todo" id="item-t27" data-q="경기지역화폐 서비스이용약관 개정 2027.1.1 거부 12-31 고객센터 1899-7997">
+          <label class="check"><input type="checkbox" data-id="d1215-27"><span class="box"></span></label>
+          <div class="body">
+            <div class="row"><h3>경기지역화폐 약관 개정 — 거부 의사</h3><span class="chip ">12-31</span></div>
+            <p>12-15 02:58 수신 — 시행일 <b>2027-01-01</b> · 충전 인센티브·캐시백 지급 근거, 프로모션 혜택 조항 신설, 환불·전환 기준 변경, 운영기간 2028-04-04까지 연장 · <b>거부하려면 12-31까지 고객센터(1899-7997)</b> · 그냥 쓰면 동의로 처리</p>
           </div>
         </li>
       </ul>
@@ -726,7 +740,9 @@ ul.list{list-style:none;margin:0;padding:0}
           <span class="int-ic" style="color:var(--green)">AD</span>
           <h3>자율주행</h3>
         </div>
-        <div class="event"><span class="dt">12-15</span><span><b>상암 레벨4 무인택시 시범운행 개시(내일)</b> — 라이드플럭스 GV80 2대, 운전석 비우고 조수석 안전관리자 탑승</span></div>
+        <div class="event"><span class="dt">12-15</span><span><b>오늘 14시 상암 레벨4 무인택시 개시</b> — 라이드플럭스 GV80 1대(최대 3대 확대), 운전석 비우고 조수석 안전관리자 탑승 · 평일 10~17시 무료 · 셔클 호출</span></div>
+        <div class="event"><span class="dt">12-15</span><span><b>EU TCMV FSD 표결</b> — 27개국 중 15개국·인구 65% 문턱</span></div>
+        <div class="event"><span class="dt">12-19</span><span><b>일본</b> 자율주행 안전기준 의견 마감 — 12월 L4 일률 형식인증·사고보고·리콜 확대</span></div>
         <div class="event"><span class="dt">12-23</span><span><b>자율주행자동차법</b> 시행 — 무인차 사고 책임 기준</span></div>
         <div class="event"><span class="dt">12-08</span><span><b>2026 강릉 ITS 포럼</b> 강릉컨벤션센터 — ITS Korea 주관, “포스트 강릉 ITS, 스마트 도시의 미래를 열다”</span></div>
         <div class="event"><span class="dt">01-01</span><span><b>자동차데이터플랫폼</b> 개인 메일 계정 이용 제한</span></div>
@@ -739,7 +755,7 @@ ul.list{list-style:none;margin:0;padding:0}
           <span class="tagline">스토브리그</span>
         </div>
         <p style="font-size:12.4px;color:var(--text-2);margin-top:7px;line-height:1.55;font-weight:500">
-          오늘 아침 KIA가 <b>김도영</b>과 2027시즌 연봉 <b>8억 원</b>에 재계약했습니다. 지난 시즌 2억5,000만 원에서 <b>220% 오른</b> 액수로, 이정후(당시 키움)의 6년 차 최고액 7억5,000만 원을 넘은 역대 최고입니다. 올해 타율 0.308·45홈런·118타점으로 생애 첫 홈런왕과 KBO MVP 2회를 차지했고, 2027시즌부터는 유격수 전환을 준비합니다.
+          12-14 KIA가 <b>김도영</b>과 2027시즌 연봉 <b>8억 원</b>에 재계약했습니다. 지난 시즌 2억5,000만 원에서 <b>220% 오른</b> 액수로, 이정후(당시 키움)의 6년 차 최고액 7억5,000만 원을 넘은 역대 최고입니다. 올해 타율 0.308·45홈런·118타점으로 생애 첫 홈런왕과 KBO MVP 2회를 차지했고, 2027시즌부터는 유격수 전환을 준비합니다.
         </p>
         <div class="event"><span class="dt">12-14</span><span><b>김도영 연봉 8억</b> KIA 재계약 — 2억5,000만 → 8억(220%↑), 6년 차 역대 최고, MVP 2회</span></div>
         <div class="event"><span class="dt">12-10</span><span><b>홍창기 KIA 4년 100억</b> 공식 발표 — 계약금 40억·연봉 40억·인센티브 20억, 외야 교통정리가 과제</span></div>
@@ -759,17 +775,17 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8.5 21h7M12 17.2V21"/><path d="M6.4 13.2l2.8-3.4 2.4 2.2 2.6-3.6 3 2.6"/></svg></span>
         <div>
           <h2 id="t-auto">콘텐츠 자동 발행</h2>
-          <div class="meta">오늘(12-14) 08:54 기준 발행 로그</div>
+          <div class="meta">오늘(12-15) 09:00 기준 발행 로그</div>
         </div>
-        <div class="right"><span class="badge ok">5라인 가동</span></div>
+        <div class="right"><span class="badge ok">6라인 가동</span></div>
       </div>
 
             <div class="auto-row">
         <span class="pf naver">N</span>
         <div class="body">
           <div class="t"><h3>네이버 라운지<small>문화부이기자</small></h3><span class="chip auto">12편 전달</span></div>
-          <p>08:30 오늘 원고 <b>12편</b>(`.json`·`.md`·포스터 `.jpg` zip)을 dean1051606@gmail.com으로 전달(`1a271c73c51888e5`) — 영화 이야기 5(2019년 2위 엔드게임·1위 극한직업, 이순신·안옥윤 도감, 호비튼) + 개별 0편 라운지 7곳 · 12-12 로그인 차단으로 못 낸 원고를 그대로 재패키징<br>
-            원격 발행은 접고 <b>크롬 F12 콘솔 v3</b>에서 목표 12편·185초 간격으로 직접 등록 · 12-13 테스트 2편이 정상 등록돼 DB <b>444건</b>(라운지 풀 147곳) · 일요일은 휴무</p>
+          <p>08:44 오늘 원고 <b>12편</b>(`.json`·`.md`·포스터 `.jpg` zip)을 dean1051606@gmail.com으로 전달(`1a276f0d5940dd45`) — 영화 이야기 5(2020년 8위 강철비2·7위 #살아있다, 이진태·공길 도감, 시네마 천국 로케이션) + 개별 0편 라운지 7곳 첫 발행 · 유사도 검증 위반 0·경고 0<br>
+            원격 발행은 접고 <b>크롬 F12 콘솔 v4</b>(`lounge_console_helper_v4.js`)에서 목표 12편·185초 간격으로 직접 등록 · DB <b>626건</b>(활동 라운지 117곳, 미발행 0편 40곳) · 일요일은 휴무</p>
           <div class="mini-bar"><i style="width:0%"></i></div>
         </div>
       </div>
@@ -778,9 +794,9 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf daum">D</span>
         <div class="body">
           <div class="t"><h3>다음 아고라<small>K리그이기자 · 3기</small></h3><span class="chip auto">2/2</span></div>
-          <p>3기 첫날 — 1회차 07:10 <b>김도영 연봉</b> “홈런왕·MVP 김도영, 연봉 8억…직관러 눈엔 아직 싸다”(476자) · 2회차 07:38 <b>농구</b> “꼴찌의 반란…하나은행, 6연승 선두 KB 83-62 격파”(474자)<br>
-            <a href="https://agorax.daum.net/content/01a27174-be83-7604-8af9-82676932ae7f" target="_blank" rel="noopener">1회차 글</a> · <a href="https://agorax.daum.net/content/01a2718f-4d79-75c4-acbe-014e4530b103" target="_blank" rel="noopener">2회차 글</a><br>
-            내 팀 게시판은 12-15~16 순차 오픈 — 열리면 첫 글은 게시판에 올리고 원글 07:00·07:30 리듬은 유지</p>
+          <p>3기 2일차 — 1회차 07:11 <b>토트넘 대패</b> “자책골·핸드볼 PK로 자멸…토트넘, 헐 시티에 0-2”(487자) · 2회차 07:40 <b>배구</b> “사령탑·세터 맞바꾼 두 팀, 17일 대전서 3위 격돌”(491자)<br>
+            <a href="https://agorax.daum.net/content/01a2769c-bd72-716e-a9ae-aad45eac945d" target="_blank" rel="noopener">1회차 글</a> · <a href="https://agorax.daum.net/content/01a276b6-6456-7583-94d1-688260759bea" target="_blank" rel="noopener">2회차 글</a><br>
+            내 팀 게시판은 2일차까지 미오픈 — 열리면 첫 글은 게시판에 올리고 원글 07:00·07:30 리듬은 유지</p>
           <div class="mini-bar"><i style="width:100%"></i></div>
         </div>
       </div>
@@ -789,16 +805,24 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf daum">D</span>
         <div class="body">
           <div class="t"><h3>아고라 답글<small>경제·스포츠</small></h3><span class="chip">12·15·18시</span></div>
-          <p>매일 <b>12:00 · 15:00 · 18:00</b> 3시간 이격 1건씩(하루 3건) — 정치·시사 제외, 경제·스포츠 타인 글에 1~2문장 구어체 · 오늘 세 회차 모두 대기 · 12-13은 스포츠(직관 찐팬 방향 반영) 3/3 마감</p>
+          <p>매일 <b>12:00 · 15:00 · 18:00</b> 3시간 이격 1건씩(하루 3건) — 정치·시사 제외, 경제·스포츠 타인 글에 1~2문장 구어체 · 오늘 세 회차 모두 대기 · 12-14는 스포츠(직관 찐팬 방향 반영) 3/3 마감</p>
+        </div>
+      </div>
+
+      <div class="auto-row">
+        <span class="pf daum">D</span>
+        <div class="body">
+          <div class="t"><h3>아고라 연예 핫토픽<small>K리그이기자 · 3기</small></h3><span class="chip">11·14시</span></div>
+          <p>12-14 등록 — 매일 <b>11:00 · 14:00</b> 두 건씩 연예 화제글(가요·방송·드라마·영화·공연 순환, 언론사 2곳 이상 확인된 팩트만) · 다른 카테고리 글도 3기 미션 개수에 포함(팀·성과 점수는 스포츠 게시판 글만) · 오늘 11:00 첫 회차 대기</p>
         </div>
       </div>
 
       <div class="auto-row">
         <span class="pf tistory">T</span>
         <div class="body">
-          <div class="t"><h3>티스토리<small>AI이모씨</small></h3><span class="chip auto">38회차</span></div>
-          <p>누적 <b>38편</b>(AI 14·자율주행 12·로봇 12) · 오늘 08:43 38회차 <b>AI 트렌드</b> 공개 — “[AI 트렌드] "24시간 혼자 일한다" GPT-6.3 vs 학습을 1월로 미룬 앤트로픽: AI가 AI를 만드는 시대의 두 속도” · 다음 39회차는 <b>자율주행</b><br>
-            <a href="https://lsi307.tistory.com/38" target="_blank" rel="noopener">lsi307.tistory.com/38</a></p>
+          <div class="t"><h3>티스토리<small>AI이모씨</small></h3><span class="chip auto">39회차</span></div>
+          <p>누적 <b>39편</b>(AI 14·자율주행 13·로봇 12) · 오늘 08:44 39회차 <b>자율주행</b> 공개 — “[자율주행] 상암 무인택시 1대 vs 중국 노변기지국 1만1,000대: 차·도로·규정, 한국이 비운 두 칸은?” · 다음 40회차는 <b>로봇</b><br>
+            <a href="https://lsi307.tistory.com/39" target="_blank" rel="noopener">lsi307.tistory.com/39</a></p>
         </div>
       </div>
 
@@ -806,8 +830,8 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="pf naver">B</span>
         <div class="body">
           <div class="t"><h3>네이버 블로그<small>이모씨</small></h3><span class="chip">1일 0/2</span></div>
-          <p>12-11~13 공개 <b>0편</b> · 최신 공개 글은 12-10 18:59 <b>KBO 굿즈 3종</b>(<b>224511511637</b>) · 임시저장 10편 · 원격 로그인이 계속 막혀 집 PC `blog_draft.py`로만 임시저장 가능<br>
-            대기 초안 4건 — 벌툰 산본역점·따스한 꿈(방문 전) · 무료 AI API 7대장 · eSIM(카드뉴스 2장)<br>
+          <p>12-11~14 공개 <b>0편</b> · 최신 공개 글은 12-10 18:59 <b>KBO 굿즈 3종</b>(<b>224511511637</b>) · 임시저장 10편 · 원격 로그인이 계속 막혀 집 PC `blog_draft.py`·`blog_console_helper.js`로만 임시저장 가능<br>
+            대기 초안 — 동흥관수타짜장(12-14 작성) · 무료 AI API 7대장 · eSIM(카드뉴스 2장) · 벌툰 산본역점·따스한 꿈(방문 전)<br>
             <a href="https://blog.naver.com/2merchant1" target="_blank" rel="noopener">blog.naver.com/2merchant1</a></p>
         </div>
       </div>
@@ -815,8 +839,8 @@ ul.list{list-style:none;margin:0;padding:0}
       <div class="auto-row">
         <span class="pf pause">Ⅱ</span>
         <div class="body">
-          <div class="t"><h3>로컬 자동 발행<small>크롬 F12 · PC</small></h3><span class="chip">v3 완성</span></div>
-          <p>라운지 <b>F12 콘솔 입력기 v3</b>(12-13 완성) — 목표 편수·간격을 넣고 실행하면 등록까지 자동 · 12-14부터 매일 08:30 원고 12편이 메일로 도착 · 아고라 `agora-local-publisher.zip`은 실행 전 <b>프로필 피드에서 당일 이력·종목 중복 확인</b></p>
+          <div class="t"><h3>로컬 자동 발행<small>크롬 F12 · PC</small></h3><span class="chip">v4 완성</span></div>
+          <p>라운지 <b>F12 콘솔 입력기 v4</b>(`lounge_console_helper_v4.js`, 12-14 갱신) — `.md` 원고를 패널에 끌어다 놓으면 큐에 들어가고 시작을 누르면 목표 편수·185초 간격으로 등록, 급하면 ‘지금 올리기’ · 12-14부터 매일 08:30 원고 12편이 메일로 도착(오늘은 08:44) · 아고라 `agora-local-publisher.zip`은 실행 전 <b>프로필 피드에서 당일 이력·종목 중복 확인</b></p>
         </div>
       </div>
 
@@ -835,20 +859,20 @@ ul.list{list-style:none;margin:0;padding:0}
         <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.2 12 4l8.5 4.2v8.4L12 21l-8.5-4.4z"/><path d="M3.5 8.2 12 12.6l8.5-4.4M12 12.6V21"/></svg></span>
         <div>
           <h2 id="t-shop">쇼핑 · 배송 · 보안</h2>
-          <div class="meta">센토 D-DAY · 클로버나인 구매 12-15 · 보안 확인 9</div>
+          <div class="meta">클로버나인 구매 D-DAY · 12-14 마감 2건 확인 · 보안 확인 9</div>
         </div>
         <div class="right"><span class="badge urgent">보안 9</span></div>
       </div>
 
             <div class="shop-block">
-        <div class="shop-t"><span class="dot" style="background:#e8553d"></span>센토 인텐스 디퓨저 — 오늘 구매평 마감</div>
-        <p>스타일씨 조건 <b>500자 + 사진 8장</b>이 <b>오늘(12-14)까지</b> — 미달 시 페이백 불가 · 12-08 20,960원 결제(호텔우드 550ml 3개), 12-12 도착 예정이던 주문(확인 메일 21,970원) 수령 확인 · 사진은 8장 이상 준비</p>
-        <div class="kv"><span class="pill warn">D-DAY · 500자+8장</span><span class="pill">수령 확인</span></div>
+        <div class="shop-t"><span class="dot" style="background:#e8553d"></span>스타일씨 12-14 마감 2건 — 등록 확인</div>
+        <p><b>센토 인텐스 디퓨저</b>(구매평 500자 + 사진 8장, 미달 시 페이백 불가)와 <b>팔레오 당근주스</b>(포토리뷰·MY체험단 인증)가 <b>12-14 마감</b>이었음 — 등록 완료 기록이 확인되지 않아 <b>확인 필요</b> · 12-12 도착분 센토 550ml 3개(결제 20,960원·주문확인 21,970원) 수령 후 사진 촬영</p>
+        <div class="kv"><span class="pill warn">마감 지남 · 확인</span><span class="pill">페이백 조건</span></div>
       </div>
 
       <div class="shop-block">
-        <div class="shop-t"><span class="dot" style="background:#0f766e"></span>클로버나인 아이폰 17 프로 필름 — 당첨, 구매 12-15</div>
-        <p>스타일씨 <b>클로버나인 아이폰 17 프로 4in1 보호필름 2종</b>(171959) 당첨 — 12-13 11:00 상인이 님 비서 회신으로 미션 확인 · <b>12-15까지 구매</b>, 쿠팡 구매평 <b>12-19까지</b>(실구매가 0원) · 신청 계정 ls72</p>
+        <div class="shop-t"><span class="dot" style="background:#0f766e"></span>클로버나인 아이폰 17 프로 필름 — 구매 D-DAY</div>
+        <p>12-14 21:42 쿠팡 주문 3건 <b>18,960원</b>에 <b>클로버나인 세이프 사생활보호 프라이버시 강화유리 2P(5,000원)</b> 포함 — <b>12-15 도착 예정</b>, 주문확인 메일이 스팸함으로 분류 · 당첨 미션은 <b>아이폰 17 프로 4in1 필름 2종</b>이라 이 주문이 해당 상품인지 확인 · 쿠팡 구매평 <b>12-19까지</b>(실구매가 0원) · 신청 계정 ls72</p>
         <div class="kv"><span class="pill warn">구매 12-15</span><span class="pill">구매평 12-19</span></div>
       </div>
 
@@ -860,8 +884,8 @@ ul.list{list-style:none;margin:0;padding:0}
 
       <div class="shop-block">
         <div class="shop-t"><span class="dot" style="background:#d97706"></span>닥터디엣 글루타치온 50X — 리뷰 12-15</div>
-        <p>12-08 14:07 쿠팡 <b>49,800원</b> 결제 → 12-09 도착 · 캠페인 구매링크 + 로켓배송 금지 조건이라 링크 구매 여부 확인 · 12-15까지 주문내역·별점 5점 리뷰 캡처 2장 제출(전액 페이백 대상)</p>
-        <div class="kv"><span class="pill">D-1 · 리뷰 캡처</span><span class="pill">링크 구매 확인</span></div>
+        <p>12-08 14:07 쿠팡 <b>49,800원</b> 결제 → 12-09 도착 · 캠페인 구매링크 + 로켓배송 금지 조건이라 링크 구매 여부 확인 · <b>오늘(12-15)까지</b> 주문내역·별점 5점 리뷰 캡처 2장 제출(전액 페이백 대상)</p>
+        <div class="kv"><span class="pill warn">D-DAY · 리뷰 캡처</span><span class="pill">링크 구매 확인</span></div>
       </div>
 
       <div class="shop-block">
@@ -877,15 +901,15 @@ ul.list{list-style:none;margin:0;padding:0}
       </div>
 
       <div class="shop-block">
-        <div class="shop-t"><span class="dot" style="background:#8e44ad"></span>하나카드 12월 명세서 — 미개봉</div>
-        <p>12-04 04:06 수신 — 생년월일 6자리 보안메일(<b>downloads/hanacard_20261213.html</b>) · <b>청구 금액 미확인</b> · 결제일 12-13은 지남 · 12-13 08:59 하나카드 쿠팡 결제 19,790원(해표 참기름 외 5건)은 별도</p>
+        <div class="shop-t"><span class="dot" style="background:#8e44ad"></span>하나카드·KT 12월 명세서 — 미개봉</div>
+        <p><b>하나카드</b> 12-04 04:06 수신 — 생년월일 6자리 보안메일(<b>downloads/hanacard_20261213.html</b>) · <b>청구 금액 미확인</b> · 결제일 12-13은 지남 · <b>KT</b> 12-12 09:50 12월 email 명세서(152KB) 본문 미열람 · 12-13 08:59 KICC ‘쿠팡(주) 신용카드 결제’ 알림은 별도</p>
         <div class="kv"><span class="pill warn">미개봉</span><span class="pill">결제일 지남</span></div>
       </div>
 
       <div class="shop-block">
-        <div class="shop-t"><span class="dot" style="background:#4285f4"></span>Google 계정 비밀번호 변경 · Cloudflare</div>
-        <p>12-13 23:06 dean1051606@gmail.com <b>비밀번호 변경</b>(계정 복구) · 23:16 Cloudflare 변경, IP <b>195.86.238.113</b>(KT 서울 · 집 PC 추정) · 23:22 Pickle의 Google 액세스 재승인 · 볼트의 google.com 값이 낡았을 가능성</p>
-        <div class="kv"><span class="pill warn">볼트 갱신</span><span class="pill">본인 작업으로 확인</span></div>
+        <div class="shop-t"><span class="dot" style="background:#4285f4"></span>Google 비밀번호 변경 · 패스키 2건</div>
+        <p>12-13 23:06 dean1051606@gmail.com <b>비밀번호 변경</b>(계정 복구) · Windows 새 로그인 · 23:22 Pickle의 Google 액세스 재승인 · <b>12-14 08:36·21:34 패스키가 2건 등록</b>(같은 보안 스레드 4건) — 새 PC·Pickle 연동으로 보이나 <b>본인 등록 여부 확인 필요</b> · 볼트의 google.com 값이 낡았을 가능성</p>
+        <div class="kv"><span class="pill warn">패스키 2건 확인</span><span class="pill">볼트 갱신</span></div>
       </div>
 
       <div class="shop-block">
@@ -902,8 +926,8 @@ ul.list{list-style:none;margin:0;padding:0}
 
       <div class="shop-block">
         <div class="shop-t"><span class="dot" style="background:#d97706"></span>쿠팡 주문·배송</div>
-        <p>12-13 08:59 <b>해표 참기름 외 5건</b> 19,790원(하나카드·승인 22549133) · 12-12 도착 예정 <b>센토 디퓨저 550ml 3개</b> 21,970원(주문 확인 메일이 스팸함) · 12-10 <b>IFNA 신발주머니</b> 6,900원 · 와우 월회비 7,890원(12-03~2027-01-02)</p>
-        <div class="kv"><span class="pill warn">센토 수령 확인</span><span class="pill">와우회원</span></div>
+        <p><b>12-14 21:42 쿠팡 주문 3건 18,960원</b>(쿠페이 계좌이체) — 베티에스 셀프왁싱 프리미엄 바디트리머 2개입 6,490원 · caseplz 0.33mm 초강화유리 아이폰 17 프로 3세트 9,900원 · <b>클로버나인 세이프 프라이버시 2P 5,000원</b> → <b>12-15 도착 예정</b>(주문확인 메일은 스팸함) · 12-13 08:59 해표 참기름 외 5건 19,790원(하나카드) · 12-10 IFNA 신발주머니 6,900원 · 와우 월회비 7,890원(12-03~2027-01-02)</p>
+        <div class="kv"><span class="pill warn">오늘 3건 도착</span><span class="pill">와우회원</span></div>
       </div>
 
       <div class="shop-block">
@@ -926,8 +950,8 @@ ul.list{list-style:none;margin:0;padding:0}
 
       <div class="shop-block">
         <div class="shop-t"><span class="dot" style="background:#2f6fed"></span>체험단 일정 · 맛집 지도</div>
-        <p>미니앱 <b>12-14 06:33 갱신</b>(상인이님 피클이 보낸 HTML로 교체) — 당첨·진행중 <b>9</b> · 조치 필요 <b>5</b> · 신청중 <b>64</b> · 완료 <b>27</b><br>클로버나인 필름 당첨(구매 12-15) · 리뷰플레이스 2곳(리뷰 12-27) · 피클리 3건 신청 대기</p>
-        <div class="kv"><span class="pill good">12-14 갱신</span><span class="pill">신청중 64</span></div>
+        <p>미니앱 <b>12-15 07:06 갱신</b>(상인이님 피클이 보낸 HTML로 교체) — 당첨·진행중 <b>10</b> · 조치 필요 <b>5</b> · 신청중 <b>64</b> · 완료 <b>29</b><br>클로버나인 필름 당첨(구매 12-15) · 리뷰플레이스 2곳(리뷰 12-27) · 피클리 3건 신청 대기</p>
+        <div class="kv"><span class="pill good">12-15 갱신</span><span class="pill">신청중 64</span></div>
       </div>
 
       <div class="shop-block">
@@ -1004,7 +1028,7 @@ ul.list{list-style:none;margin:0;padding:0}
 
       <div class="shop-block">
         <div class="shop-t"><span class="dot" style="background:#2f6ea8"></span>피클 비서실 GitHub 저장소</div>
-        <p><b>lsi307-create/pickle-office</b> 12-14 확인 기준 아직 <b>PUBLIC</b> · 오늘 갱신분 푸시 후 Settings에서 <b>Private 전환</b> 권장(이름·마감·일정 노출 방지)</p>
+        <p><b>lsi307-create/pickle-office</b> 12-15 확인 기준 아직 <b>PUBLIC</b> · 오늘 갱신분 푸시 후 Settings에서 <b>Private 전환</b> 권장(이름·마감·일정 노출 방지)</p>
         <div class="kv"><span class="pill warn">전환 필요</span></div>
       </div>
 
@@ -1020,7 +1044,7 @@ ul.list{list-style:none;margin:0;padding:0}
 
   <p class="foot">
     피클이 <b>매일 08:45</b>에 메일·발행 로그·배송·일정을 훑어 정리해 두는 비서실입니다.<br>
-    마지막 갱신 <b>2026.12.14 (월) 08:54 KST</b> · 일정은 ‘Liverpool FC’ 캘린더(향후 7일)와 확인된 마감만 반영
+    마지막 갱신 <b>2026.12.15 (화) 09:00 KST</b> · 일정은 ‘Liverpool FC’ 캘린더(향후 7일)와 확인된 마감만 반영
   </p>
 </div>
 
